@@ -2,6 +2,8 @@
 
 **T.U.E.S.D.A.Y.** is a highly responsive, intelligent digital voice assistant inspired by Tony Stark's AI assistants (like J.A.R.V.I.S. and F.R.I.D.A.Y.). 
 
+Demo Video - https://www.instagram.com/reel/DX112kPMSuo/?igsh=MTN5YnBvdmtzMDdtNQ==
+
 **Why the name "Tuesday"?**  
 I named it Tuesday because I was born on a Tuesday, and it's also the day dedicated to Lord Hanuman Ji!
 
